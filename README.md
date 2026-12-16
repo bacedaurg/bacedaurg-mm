@@ -74,4 +74,4 @@ Four management commands end-to-end: `init-keystore` → `fund` → `run` → `d
 
 Terms: 50% upfront, 50% upon verified live mainnet test on client VPS (USDT/USDC). No free custom test runs — all capabilities verified via live Solscan proof above.
 
-Contact (async only): Telegram **[@bacedaurg](https://t.me/bacedaurg)** · **vlad@bacelaur.com** · **[bacelaur.com](https://bacelaur.com)** · X **[@vladbacelaur](https://x.com/vladbacelaur)**
+Contact (async only): Telegram **[@bacedaurg](https://t.me/bacedaurg)** · X **[@vladbacelaur](https://x.com/vladbacelaur)** · **vlad@bacelaur.com** · X **[@vladbacelaur](https://x.com/vladbacelaur)**
