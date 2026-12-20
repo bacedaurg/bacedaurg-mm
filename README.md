@@ -1,4 +1,4 @@
-# BACEDAURG-MM — Self-Hosted Rust Market-Making & Volume Engine
+# BACEDAURG-MM - Self-Hosted Rust Market-Making & Volume Engine
 
 Non-custodial, MEV-protected execution engine deployed on your own Linux VPS.
 Zero SaaS lock-in, zero third-party key custody.
